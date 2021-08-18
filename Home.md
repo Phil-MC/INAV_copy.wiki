@@ -25,16 +25,16 @@ If  you elect to use the internal FC magnetometer you are highly likely to have 
 
 ## Installing the GPS unit
 
-Just to avoid the mistake many people do while installing a GPS unit (aka pointing the antenna towards the ground): _(thanks to quadmeup.com for the images)_
+Just to avoid the mistake many people do while installing a GPS unit (aka pointing the antenna towards the ground): _(thanks to Phil-MC for the images)_
 
 <table>
   <tbody>
     <tr>
-      <td><img src="https://user-images.githubusercontent.com/65187658/129779624-a257cb09-5f12-4200-9a9f-d95b96f9bc8e.png" width="300"></td>
+      <td><img src="https://user-images.githubusercontent.com/65187658/129951933-6df4d873-b50a-4fe7-b12f-f4041402a4a9.jpg" width="300"></td>
       <td>This side has to point towards the sky</a></td>
     </tr>
     <tr>
-      <td><img src="https://user-images.githubusercontent.com/65187658/129779770-08fa7910-f803-4d0e-89c0-644fc04bed6e.png" width="300"></td>
+      <td><img src="https://user-images.githubusercontent.com/65187658/129952395-29948465-76ec-48ac-a1b7-7e1c1e539f07.jpg" width="300"></td>
       <td>This side has to point towards the ground</a></td>
     </tr>
   </tbody>
@@ -126,8 +126,8 @@ They are cheap and because they use the Russian satellite network called GLONASS
 
 Also as a bonus with such units they have a magnetometer (a compass) on the underside of the board too! 
 
-<img src="https://img2.banggood.com/thumb/large/upload/2015/09/SKU287158/SKU287158-1.jpg">
-<img src="https://quadmeup.com/wp-content/uploads/2016/03/beitian-bn-880-top.jpg">
+<img src="https://user-images.githubusercontent.com/65187658/129951933-6df4d873-b50a-4fe7-b12f-f4041402a4a9.jpg">
+<img src="https://user-images.githubusercontent.com/65187658/129952395-29948465-76ec-48ac-a1b7-7e1c1e539f07.jpg">
 
 An important note is that on top of the protective shell of the MN-M8N there is an arrow, this needs to point towards the front of your model. The BN-880 plug needs to point down and to the rear of your model. It is also recommended to [encase](https://www.thingiverse.com/search?q=bn-880&dwh=665c615230c1cbf) the BN-880 as it is quite fragile.
 
